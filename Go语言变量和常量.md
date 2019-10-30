@@ -1,4 +1,4 @@
-变量的定义# 
+### 变量的定义
 第一种：先声明后使用（和Java相似，java是类型在前，变量名在后，GO是变量名在前，类型在后）
 var a int
 a = 1
@@ -32,7 +32,7 @@ func numbers()(int,int,string){
   return a,b,c
 }`
 
-常量的定义# 
+### 常量的定义
 显式类型定义：const b string = "abc"
 隐式类型定义：const b = "qwe"
 多重赋值：const a, b, c = 1, "sun", flase
